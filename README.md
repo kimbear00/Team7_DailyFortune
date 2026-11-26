@@ -1,4 +1,4 @@
-/* �꾩껜 湲곕낯 �щ갚 諛� �고듃 珥덇린�� */
+/*  */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -12,7 +12,7 @@ body {
   line-height: 1.6;
 }
 
-/* �곷떒 �ㅻ뜑 */
+/*  */
 .site-header {
   background-color: #ef5350;
   color: #ffffff;
@@ -31,7 +31,7 @@ body {
   opacity: 0.92;
 }
 
-/* 硫붿씤 2�� �덉씠�꾩썐 */
+/*  */
 .container {
   max-width: 960px;
   margin: 32px auto;
@@ -41,7 +41,7 @@ body {
   align-items: flex-start;
 }
 
-/* �쇱そ 罹섎┛�� �곸뿭 */
+/*  */
 .calendar-section {
   flex: 1.2;
   background: #ffffff;
@@ -75,7 +75,7 @@ body {
   background-color: #e2e6f0;
 }
 
-/* �붿씪 諛� �좎쭨 7�� 寃⑹옄 */
+/*  */
 .weekdays,
 .days-grid {
   display: grid;
@@ -100,7 +100,7 @@ body {
   color: #1e88e5;
 }
 
-/* 媛쒕퀎 �좎쭨 移� */
+/*  */
 .day-cell {
   aspect-ratio: 1 / 1;
   display: flex;
@@ -122,21 +122,21 @@ body {
   cursor: default;
 }
 
-/* �ㅻ뒛 �좎쭨 �쒖떆 */
+/*  */
 .day-cell.today {
   border: 2px solid #ef5350;
   font-weight: bold;
   color: #ef5350;
 }
 
-/* �ъ슜�먭� �대┃�� �좏깮�� �좎쭨 */
+/*  */
 .day-cell.selected {
   background-color: #ef5350 !important;
   color: #ffffff !important;
   font-weight: bold;
 }
 
-/* 誘몃옒 �좎쭨 (�대┃ 鍮꾪솢�깊솕) */
+/*  */
 .day-cell.disabled {
   color: #bbb;
   background-color: #fafafa;
@@ -151,7 +151,7 @@ body {
   text-align: center;
 }
 
-/* �ㅻⅨ履� �댁꽭 寃곌낵 移대뱶 */
+/*  */
 .fortune-section {
   flex: 1;
 }
@@ -175,7 +175,7 @@ body {
   margin-bottom: 20px;
 }
 
-/* �ъ폆紐� �대�吏� / 紐ъ뒪�곕낵 �쒖떆 諛뺤뒪 */
+/*  */
 .pokemon-img-box {
   width: 150px;
   height: 150px;
@@ -195,7 +195,7 @@ body {
   object-fit: contain;
 }
 
-/* �대�吏�媛� �놁쓣 �� 蹂댁뿬二쇰뒗 CSS 紐ъ뒪�곕낵 洹몃옒�� */
+/*  */
 .pokeball-placeholder {
   width: 96px;
   height: 96px;
@@ -258,7 +258,7 @@ body {
   border-top: 1px dashed #ddd;
 }
 
-/* �섎떒 �명꽣 */
+/*  */
 .site-footer {
   text-align: center;
   padding: 24px;
@@ -266,7 +266,7 @@ body {
   font-size: 0.85rem;
 }
 
-/* �붾㈃�� 醫곸쓣 ��(紐⑤컮��) �몃줈 諛곗튂 */
+/*  */
 @media (max-width: 768px) {
   .container {
     flex-direction: column;
