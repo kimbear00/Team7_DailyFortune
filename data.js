@@ -210,4 +210,39 @@ const POKEMON_FORTUNES = [
     luckyItem: "파란색 텀블러",
     image: "000901.png"
   },
+  {
+    name: "블루",
+    type: "페어리 타입",
+    fortune: "평소보다 주변 사람들의 관심을 많이 받는 날! 먼저 다가가면 뜻밖의 좋은 인연이 생길 거야.",
+    luckyItem: "복숭아맛 캔디",
+    image: "020901.png"
+  },
+  {
+    name: "전룡",
+    type: "전기 타입",
+    fortune: "네 존재감이 반짝이는 날! 자신 있게 의견을 표현하면 좋은 기회가 찾아올 거야.",
+    luckyItem: "탄산음료",
+    image: "018101.png"
+  },
+  {
+    name: "앱솔",
+    type: "약 타입",
+    fortune: "예리한 직감이 빛을 발하는 날! 중요한 선택 앞에서 자신의 판단을 믿어봐.",
+    luckyItem: "카드 지갑",
+    image: "035901.png"
+  },
+  {
+    name: "지라치",
+    type: "강철 · 에스퍼 타입",
+    fortune: "오랫동안 바라던 일에 작은 진전이 생기는 날! 마음속 소원을 다시 떠올려 봐.",
+    luckyItem: "별 모양 쿠키",
+    image: "038501.png"
+  },
+  {
+    name: "팽도리",
+    type: "물 타입",
+    fortune: "새로운 일을 시작하기 좋은 날! 조금 서툴러도 자신감을 잃지 마.",
+    luckyItem: "블루베리 요거트",
+    image: "039301.png"
+  }
 ];
