@@ -45,8 +45,23 @@ function showFortuneForDate(year, month, day) {
   document.getElementById("pokemon-name").textContent = data.name;
   document.getElementById("pokemon-type").textContent = data.type;
 
-  // 운세 내용 출력
-  document.getElementById("fortune-message").textContent = data.fortune;
+  // 운세 내용 출력 (Typed.js 타자 효과 적용)
+  const fortuneMsgEl = document.getElementById("fortune-message");
+  fortuneMsgEl.textContent = "";
+
+  if (window.fortuneTyped) {
+    window.fortuneTyped.destroy();
+  }
+
+  if (typeof Typed === "function") {
+    window.fortuneTyped = new Typed(fortuneMsgEl, {
+      strings: [data.fortune],
+      typeSpeed: 35,
+      showCursor: false
+    });
+  } else {
+    fortuneMsgEl.textContent = data.fortune;
+  }
 
   // 행운 아이템 출력
   document.getElementById("lucky-item").textContent = data.luckyItem;
